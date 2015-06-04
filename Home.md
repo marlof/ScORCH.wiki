@@ -22,7 +22,7 @@ If you are responsible for deploying application components for a number of serv
 * Agnostic of back-end deployment frameworks
 * Links to ticketing systems
 * Link the front end to a web page meaning fewer callouts, more out-of-hour deployments
-* Logs details or all requests
+* Logs details of all requests
 
 ### CSI
 * More service improvements
