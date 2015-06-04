@@ -4,8 +4,30 @@
 
 So you've managed to get most of your working day converted into automation scripts. What you need now is a way of making them run in a controlled, repeatable, consistent and predictable manner.
 
-ScORCH is a customisable light weight orchestration tool designed by a former system administrator. Working with a couple of other previous system administrators, the tools features have been refined over a number of years and was a DevOps tools before the mantra of DevOps had even been defined.
+ScORCH is a customisable light weight orchestration tool designed by a former system administrator. Working with a couple of other previous system administrators, features of the tools have come from years of experience and been refined. A DevOps tool before the mantra of DevOps had even been defined.
 
+If you are responsible for deploying application components for a number of services across 
+
+### Productivity
+* Scheduling orchestration tool to manage and execute automated deployments
+* Manage concurrent jobs to multiple environments and services
+* Faster turnaround after failures fixed
+
+### Collaboration
+* Team based dashboard
+* Open and transparent
+* Collaborative issue resolution and job resumption after failures
+
+### Integration
+* Agnostic of back-end deployment frameworks
+* Links to ticketing systems
+* Link the front end to a web page meaning fewer callouts, more out-of-hour deployments
+* Logs details or all requests
+
+### CSI
+* More service improvements
+* More accurate estimating
+* Reporting targets areas for improvement 
 
     # scorch
       ------> fn_LoadFunctions
