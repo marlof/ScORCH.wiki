@@ -50,7 +50,7 @@ Functions
     # Scorch_Dispatcher
       ------> fn_Dispatcher         Requires: Enhanced previous run check and deadlock prevention
       ------> fn_CheckDispatcher    Requires: ps improvement (ps not providing full in on cygwin)
-      ------> fn_RunJobs            Requires: deadlock prevnetion, orphaned job clean up
+      ------> fn_RunJobs            Requires: deadlock prevention, orphaned job clean up
     # Scorch_Layout
       ------> fn_SetLayout
       ------> fn_ShowTop
