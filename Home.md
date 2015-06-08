@@ -4,9 +4,9 @@
 
 So you've managed to get most of your working day and converted lots of regular actions into automation scripts. What you need now is a way of making them run in a controlled, repeatable, consistent and predictable manner.
 
-ScORCH is a customisable light weight orchestration tool designed by a former system administrator. Working with a couple of other previous system administrators, features of the tools have come from years of experience and been refined. A DevOps tool before the mantra of DevOps had even been defined.
+ScORCH is a customisable light weight orchestration tool designed by a former system administrator who has worked in both financial and government sectors. Working with a couple of other previous system administrators, features of the tool have come from years of experience working across the DevOps boundaries and been refined. It is a DevOps tool that was created before the mantra of DevOps had even been defined and as one of the people who has used the tool has said, "ScORCH is elegant in is simplicity and it goes hand in hand with my current methods". 
 
-If you are responsible for deploying application components for a number of services across 
+Keep using your current methods! ScORCH is agnostic of the framework you use for commissioning new VMs. It doesnt care if you want to use Puppet for managing your infrastructure or Ansible for deploying your applications or containers. What is does allow you to do is bring the best off those products together. 
 
 ### Productivity
 * Scheduling orchestration tool to manage and execute automated deployments
@@ -21,7 +21,7 @@ If you are responsible for deploying application components for a number of serv
 ### Integration
 * Agnostic of back-end deployment frameworks
 * Links to ticketing systems
-* Link the front end to a web page meaning fewer callouts, more out-of-hour deployments
+* Link the front end to a self service page (fewer callouts, more out-of-hour deployments)
 * Logs details of all requests
 
 ### CSI
