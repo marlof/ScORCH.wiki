@@ -2,7 +2,7 @@
 
 ## The system administrator's orchestration tool.
 
-autoscorch.com
+www.autoscorch.com
 
 So you've managed to get most of your working day and converted lots of regular actions into automation scripts. What you need now is a way of making them run in a controlled, repeatable, consistent and predictable manner.
 
