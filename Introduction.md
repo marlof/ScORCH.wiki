@@ -1,0 +1,1 @@
+ScOrch is an enterprise capable task creation and orchestration tool. It is particularly suited towards deployment and has been used to successfully automate middleware stop start procedures, middleware patches, application deployments and configuration as well as complex bespoke application and database artefact deployments.
