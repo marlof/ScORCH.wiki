@@ -11,11 +11,11 @@ An example plugin:
 
 `2		{`
 
-`3		  GetVar -pattern "Pause" -name "PAUSE" -default "60`
+`3		  GetVar -pattern "Pause" -name "PAUSE" -default "60"`
 
-'4		  GetVar -pattern "Fail"  -name "FAIL"  -default "0"
+`4		  GetVar -pattern "Fail"  -name "FAIL"  -default "0"`
 
-5		  Task "hostname"`
+`5		  Task "hostname"`
 
 `6		  Task "sleep ${PAUSE}"`
 
