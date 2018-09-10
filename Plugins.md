@@ -7,6 +7,7 @@ Plugins can be downloaded from the ScOrch community or you can write your own pl
 When created, the plugin name and the file has to start with a prefix of “SP_”. This is to distinguish ScOrch plugins from other potential files that may interfere with the smooth running of the main program.
 
 An example plugin:
+
 `1		SP_SAFEDEMO()`
 
 `2		{`
@@ -29,8 +30,13 @@ An example plugin:
 
 The plugin above is simply a bash function. It is stored as a separate file anywhere in the directory structure below the plugins directory. Two ScOrch functions calls shown above are:
 
+
 •	GetVar	<params>	a way of passing specific run time parameters
+
 •	Task <string>		that will add a specific task to a job
+
 •	tryTask	 <string>	adds a task but will allow job to continue if task fails
+
 •	pauseTask n		run the sleep command for n number of seconds
+
 •	breakTask <string>	force a break point for manual intervention
