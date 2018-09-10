@@ -8,9 +8,13 @@ When created, the plugin name and the file has to start with a prefix of â€œSP_â
 
 An example plugin:
 `1		SP_SAFEDEMO()`
+
 `2		{`
+
 `3		  GetVar -pattern "Pause" -name "PAUSE" -default "60`
-4		  GetVar -pattern "Fail"  -name "FAIL"  -default "0"
+
+'4		  GetVar -pattern "Fail"  -name "FAIL"  -default "0"
+
 5		  Task "hostname"`
 
 `6		  Task "sleep ${PAUSE}"`
