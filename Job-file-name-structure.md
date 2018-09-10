@@ -3,12 +3,19 @@ The file name of each job
         If there is no LABEL defined, the str_Label is set to the ACTION
 
 `        file_Job=	${str_JobPrefix}`
+
 		`${TICKET}_`
+
 		`${int_JobID}.`
+
 		`${str_Label}.`
+
 		`${int_JobCount}_`
+
 		`${str_Call}_`
+
 		`${ENVIRONMENT}_`
+
 		`${RELEASE}`
 
 
