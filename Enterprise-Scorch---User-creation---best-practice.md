@@ -1,4 +1,4 @@
-## # Adding a new user to the group
+## Adding a new user to the group
 If you wish to create new users use useradd. In this example we are adding the user bob:
 $ useradd -g scorch bob                 # User is a member of scorch only
 
