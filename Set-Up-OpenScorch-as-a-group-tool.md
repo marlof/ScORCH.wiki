@@ -6,6 +6,7 @@ Decide on a scorch base directory
 Create the base directory
 
 `$ mkdir ${dir_Base}`
+
 `$ cd ${dir_Base}`
 
 Copy the openscorch file into this directory and execute it for the first time as the system user.
