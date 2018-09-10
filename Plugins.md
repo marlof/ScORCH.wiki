@@ -35,8 +35,8 @@ The plugin above is simply a bash function. It is stored as a separate file anyw
 
 •	Task <string>		that will add a specific task to a job
 
-•	tryTask	 <string>	adds a task but will allow job to continue if task fails
+•	tryTask	| Try <string>	adds a task but will allow job to continue if task fails
 
-•	pauseTask n		run the sleep command for n number of seconds
+•	pauseTask | Sleep n		run the sleep command for n number of seconds
 
-•	breakTask <string>	force a break point for manual intervention
+•	breakTask | Manual <string>	force a break point for manual intervention
