@@ -16,11 +16,11 @@ If a job has a rules file to process, scorch will first move the job into the PE
 
 In this scenario, the pending job is waiting for the other two jobs to complete before it can leave the pending state and join the QUEUED state. Once the prerequisites are met, the job with rules can continue.
 
-` scorch [1.10]|      D:113044|        6%|Enterprise|               09/22/15 07:17:49`
-`---RUNNING-------------------------------------------------------------------------`
-`R 1 |289.DEM| DEMO-HOSTNAME| NO-ENV| NO-REL|    sleep 60 >> "${file_Log}" 2>&1;`
-`---COMPLETED-----------------------------------------------------------------------`
-  `2 |289.A.1|   DEMO-RANDOM| NO-ENV| NO-REL|scorch:150922-071735 Tasks[2] Failures[1`
-  `3 |289.B.2| DEMO-HOSTNAME| NO-ENV| NO-REL|scorch:150922-070617 Tasks[5] Failures[0`
-`=====================================================================================`
- `New | Lock | Pause | MOTD | Tasks | CSV | eXit :`
+     scorch [1.10]|      D:113044|        6%|Enterprise|               09/22/15 07:17:49
+    ---RUNNING-------------------------------------------------------------------------
+    R 1 |289.DEM| DEMO-HOSTNAME| NO-ENV| NO-REL|    sleep 60 >> "${file_Log}" 2>&1;
+    ---COMPLETED-----------------------------------------------------------------------
+      2 |289.A.1|   DEMO-RANDOM| NO-ENV| NO-REL|scorch:150922-071735 Tasks[2] Failures[1
+      3 |289.B.2| DEMO-HOSTNAME| NO-ENV| NO-REL|scorch:150922-070617 Tasks[5] Failures[0
+    =====================================================================================
+     New | Lock | Pause | MOTD | Tasks | CSV | eXit :
