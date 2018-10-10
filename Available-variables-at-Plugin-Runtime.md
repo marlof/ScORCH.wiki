@@ -7,13 +7,13 @@ Values set in the template
 
     ACTION string - containing the name of a plugin (excluding the SP_ prefix)
 
-    ACTION_LIST array - if more that one action was specified
+    ACTION_LIST list - if more that one action was specified
 
     RELEASE string - containing the Release details
 
     ENVIRONMENT string - environment 
 
-    ENVIRONMENT_LIST array - environment list
+    ENVIRONMENT_LIST list - environment list
 
     TYPE string - expected use for FULL, PARTIAL, PATCH ( a type of deployment to allow granularity within the action)
 
@@ -21,6 +21,6 @@ Values set in the template
 
     LABEL string - a nice ticket number 
 
-    str_EachRule
+    str_EachRule string - Rule from rule list
 
-    PARENT_LIST
+    PARENT_LIST list - List or prerequisite jobs
