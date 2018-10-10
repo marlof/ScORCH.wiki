@@ -2,28 +2,27 @@ All running jobs can be found in the running directory, all failed jobs can be f
 
 Each task in the job file is checked for a return code and all the tasks will either complete, in which case, the file link is moved into the completed directory, or a specific task in the job will fail and the job is moved to the failed directory.
 
-`
-States
 
-STATE		Process control into state	Process control out of state
+### States
 
-Completed	JOB				fn_HouseKeeping
+(({STATE		Process control into state	Process control out of state}))
 
-Deleted		fn_HouseKeeping			fn_HouseKeeping
+(({Completed	JOB				fn_HouseKeeping}))
 
-Failed		JOB, Rules engine		User
+(({Deleted		fn_HouseKeeping			fn_HouseKeeping}))
 
-Fixing		User				User
+(({Failed		JOB, Rules engine		User}))
 
-New		User, external process		User
+(({Fixing		User				User}))
 
-Pending		Rules Engine			fn_Dispatcher
+(({New		User, external process		User}))
 
-Queued		User, fn_ProcessRequest		fn_Dispatcher
+(({Pending		Rules Engine			fn_Dispatcher}))
 
-Running		JOB				JOB
+(({Queued		User, fn_ProcessRequest		fn_Dispatcher}))
 
-Started		fn_Dispatcher			JOB
+(({Running		JOB				JOB}))
 
-Superseded	fn_ProcessRequest		User
-`
+(({Star`ted		fn_Dispatcher			JOB}))
+
+(({Superseded	fn_ProcessRequest		User}))
