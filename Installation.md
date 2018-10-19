@@ -6,6 +6,6 @@ The enterprise version is a tar file that contains scorch, license details and t
 Bash version 4 minimum is assumed.
 
 ScOrch was written and tested in 
-bash 4.2.46(1) on CentOS 64-bit Linux 7,  installed on VMWare Player 7.1.2 and OpenBox 5.0.10 under Windows 10.
-bash 4.2.46(2) on Centos 64-bit Linux 7.4.1708, under docker 18.06.1-ce-win73
-bash 4.3.48(1) on Ubuntu 64-bit 16.04.4 LTS, under Ubuntu for Windows
+* bash 4.2.46(1) on CentOS 64-bit Linux 7,  installed on VMWare Player 7.1.2 and OpenBox 5.0.10 under Windows 10.
+* bash 4.2.46(2) on Centos 64-bit Linux 7.4.1708, under docker 18.06.1-ce-win73
+* bash 4.3.48(1) on Ubuntu 64-bit 16.04.4 LTS, under Ubuntu for Windows
