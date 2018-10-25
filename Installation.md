@@ -5,6 +5,9 @@ The enterprise version is a tar file that contains scorch, license details and t
 
 Bash version 4 minimum is assumed.
 
+In its simplest form, the following can be used to install and run ScOrch directly into a bash shell (be it in docker or on Bash for Windows)
+
+
     mkdir /tmp/scorch
     curl -o /tmp/scorch/scorch.tar http://autoscorch.com/downloads/escorch.1.53.4.tar
     cd /tmp/scorch
