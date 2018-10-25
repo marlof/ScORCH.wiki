@@ -5,6 +5,14 @@ The enterprise version is a tar file that contains scorch, license details and t
 
 Bash version 4 minimum is assumed.
 
+    mkdir /tmp/scorch
+    curl -o /tmp/scorch/scorch.tar http://autoscorch.com/downloads/escorch.1.53.4.tar
+    cd /tmp/scorch
+    chmod 755 obrar
+    tar xf scorch.tar
+    export PATH=${PATH}:/tmp/scorch
+    ./scorch -install
+
 ScOrch was written and tested in 
 * bash 4.2.46(1) on CentOS 64-bit Linux 7,  installed on VMWare Player 7.1.2 and OpenBox 5.0.10 under Windows 10.
 * bash 4.2.46(2) on Centos 64-bit Linux 7.4.1708, under docker 18.06.1-ce-win73
