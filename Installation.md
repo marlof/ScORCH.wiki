@@ -1,5 +1,6 @@
 # Quick Latest Install
 This will install the latest version (released or otherwise) into the current directory:
+
 `wget http://www.autoscorch.com/downloads/install && chmod a+x install && ./install`
 
 # Normal Installation
