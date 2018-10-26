@@ -1,3 +1,8 @@
+# Quick Latest install
+`wget http://www.autoscorch.com/downloads/install`
+`chmod a+x install`
+`./install`
+
 ScOrch is designed to be used as a team collaboration tool. As such it should be installed under a common directory with group read and execute permissions and owned by a system account. It can also be installed by each user under their home directory if required, or can use private job directories or private plugin directories with a private or group scorch. The combinations offer a lot of flexibility. 
  
 The open source version, is a single script with the simplified functions embedded and reduced comments.
