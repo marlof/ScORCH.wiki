@@ -23,7 +23,7 @@ There is a new group feature (available from 1.54) to overcome a requirement for
 
 `/str_Group=`
 
-
+Then
 `# Uncomment for group directory and file creation`
 
 `export str_Group=scorch`
