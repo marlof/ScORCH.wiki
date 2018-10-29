@@ -16,11 +16,14 @@ Copy the openscorch file into this directory and execute it for the first time a
 
 Running install creates a number of directories detail in the Directory Structure section.
 
-str_Group
-There is a new group feature (available from 1.54) to overcome a requirement for all users to be in the same primary group. If you wish to use ScOrch for collaboration work, chose a group by un-commenting out the export str_Group line in the main scorch progrm
+## str_Group
+There is a new group feature (available from 1.54) to overcome a requirement for all users to be in the same primary group. If you wish to use ScOrch for collaboration work, chose a group by un-commenting out the export str_Group line in the main `scorch` progrm
 
-vi openscorch
+`vi openscorch`
 
-/str_Group=
+`/str_Group=`
 
-# Uncomment for group directory and file creation export str_Group=scorch
+
+`# Uncomment for group directory and file creation`
+
+`export str_Group=scorch`
