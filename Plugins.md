@@ -28,15 +28,18 @@ An example plugin:
 
 `10		}`
 
-The plugin above is simply a bash function. It is stored as a separate file anywhere in the directory structure below the plugins directory. Two ScOrch functions calls shown above are:
+The plugin above is simply a bash function. It is stored as a separate file anywhere in the directory structure below the plugins directory. ScOrch functions calls shown above are:
+
 
 
 •	GetVar	<params>	a way of passing specific run time parameters
 
 •	Task <string>		that will add a specific task to a job
 
-•	tryTask	| Try <string>	adds a task but will allow job to continue if task fails
+•	Try <string>	adds a task but will allow job to continue if task fails
 
-•	pauseTask | Sleep n		run the sleep command for n number of seconds
+•	Sleep n		run the sleep command for n number of seconds
 
-•	breakTask | Manual <string>	force a break point for manual intervention
+•	Manual <string>	force a break point for manual intervention
+
+
