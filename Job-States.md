@@ -60,7 +60,7 @@ State
 
     Job State          Value     Display
 
-    Running            R         [ >>> ]
+    Running            R           >>>
 
     Failed             F         [failed]
 
