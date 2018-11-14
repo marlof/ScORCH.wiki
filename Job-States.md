@@ -26,3 +26,25 @@ Each task in the job file is checked for a return code and all the tasks will ei
     Started		fn_Dispatcher			JOB
 
     Superseded	fn_ProcessRequest		User
+
+The Task displays are handled at job run time. Each Task state transition is added to the footer of the job
+Example:
+    AUDIT:T:0:R
+    AUDIT:T:0:C
+    AUDIT:T:1:R
+    AUDIT:T:1:C
+    AUDIT:T:2:R
+    AUDIT:T:2:C
+    AUDIT:T:3:R
+    AUDIT:T:3:C
+    AUDIT:T:4:R
+    AUDIT:T:4:C
+    AUDIT:T:5:R
+    AUDIT:T:5:M
+
+State
+    Job State          Value
+    Running            R
+    Failed             F
+    Manual             M
+    Skipped            C
