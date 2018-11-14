@@ -58,12 +58,16 @@ Example:
 
 State
 
-    Job State          Value
+    Job State          Value     Display
 
-    Running            R
+    Running            R         >>>
 
-    Failed             F
+    Failed             F         failed
 
-    Manual             M
+    Manual             M         manual
 
-    Skipped            C
+    Skipped            S         skip
+
+    Complete           C         done
+
+    Tried and Failed   T         TaF
