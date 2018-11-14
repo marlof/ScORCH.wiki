@@ -60,14 +60,14 @@ State
 
     Job State          Value     Display
 
-    Running            R         >>>
+    Running            R         [ >>> ]
 
-    Failed             F         failed
+    Failed             F         [failed]
 
-    Manual             M         manual
+    Manual             M         [manual]
 
-    Skipped            S         skip
+    Skipped            S         [ skip ]
 
-    Complete           C         done
+    Complete           C         [ done ]
 
-    Tried and Failed   T         TaF
+    Tried and Failed   T         [ TaF ]
