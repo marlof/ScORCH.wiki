@@ -41,3 +41,7 @@ To enter the container and execute scorch inside of it
 
     x=$(docker ps | grep "scorch-demo" | cut -d" " -f1)
     docker exec -it $x ./scorch'
+
+To stop the container
+
+    docker stop $x
