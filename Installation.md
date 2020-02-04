@@ -30,11 +30,14 @@ ScOrch was written and tested in
 
 # Docker
 To build an image from the Dockerfile
+
 `docker build --network=host -f Dockerfile-0.1 -t webmarcit/scorch:latest .`
 
 To run a container with the image
+
 `docker run --rm -i --net=host webmarcit/scorch-demo:latest`
 
 To enter the container and execute scorch inside of it
-`x=$(docker ps | grep "scorch-demo" | cut -d" " -f1)
- docker exec -it $x ./scorch'
+
+    x=$(docker ps | grep "scorch-demo" | cut -d" " -f1)
+    docker exec -it $x ./scorch'
