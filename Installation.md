@@ -29,4 +29,4 @@ ScOrch was written and tested in
 
 
 # Docker 
-docker build --network=host -f Dockerfile-0.1 -t webmarcit/scorch:latest .
+`docker build --network=host -f Dockerfile-0.1 -t webmarcit/scorch:latest .`
