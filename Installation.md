@@ -28,7 +28,13 @@ ScOrch was written and tested in
 * bash 4.3.48(1) on Ubuntu 64-bit 16.04.4 LTS, under Ubuntu for Windows
 
 
-# Docker 
+# Docker
+To build an image from the Dockerfile
 `docker build --network=host -f Dockerfile-0.1 -t webmarcit/scorch:latest .`
 
+To run a container with the image
 `docker run --rm -i --net=host webmarcit/scorch-demo:latest`
+
+To enter the container and execute scorch inside of it
+`x=$(docker ps | grep "scorch-demo" | cut -d" " -f1)
+ docker exec -it $x ./scorch'
