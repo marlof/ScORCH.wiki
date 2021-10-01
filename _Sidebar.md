@@ -15,5 +15,5 @@
 [Variables](https://github.com/marlof/ScORCH/wiki/Available-variables-at-Plugin-Runtime)<br>
 
 [Templates](https://github.com/marlof/ScORCH/wiki/Templates)<br>
-[Plugins](https://github.com/marlof/ScORCH/wiki/Plugins)
+[Plugins](https://github.com/marlof/ScORCH/wiki/Plugins)<br>
 [Plugins Categories](https://github.com/marlof/ScORCH/wiki/Plugin-Categories)
