@@ -16,3 +16,4 @@
 
 [Templates](https://github.com/marlof/ScORCH/wiki/Templates)<br>
 [Plugins](https://github.com/marlof/ScORCH/wiki/Plugins)
+[Plugins Cats](https://github.com/marlof/ScORCH/wiki/Pluginscat)
