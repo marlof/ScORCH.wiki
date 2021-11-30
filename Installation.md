@@ -11,20 +11,16 @@ The enterprise version is a tar file that contains scorch, license details and t
 
 Bash version 4 minimum is assumed.
 
-In its simplest form, the following can be used to install and run ScOrch directly into a bash shell (be it in docker or on Bash for Windows)
-
+In its simplest form, the following can be used to extract the scripts and run ScOrch directly from a bash shell.
 
     mkdir /tmp/scorch
-    curl -o /tmp/scorch/scorch.tar http://autoscorch.com/downloads/escorch.1.53.4.tar
     cd /tmp/scorch
-    chmod 755 obrar
-    tar xf scorch.tar
-    export PATH=${PATH}:/tmp/scorch
-    ./scorch -install
+    curl -o install https://s3.eu-west-2.amazonaws.com/autoscorchdownload.com/install && chmod a+x install && ./install
 
 ScOrch was written and tested in 
 * bash 4.2.46(1) on CentOS 64-bit Linux 7,  installed on VMWare Player 7.1.2 and OpenBox 5.0.10 under Windows 10.
 * bash 4.2.46(2) on Centos 64-bit Linux 7.4.1708, under docker 18.06.1-ce-win73
+* bash 4.2.46(2) on Centos 64-bit Linux 7.6.1810
 * bash 4.3.48(1) on Ubuntu 64-bit 16.04.4 LTS, under Ubuntu for Windows
 
 
